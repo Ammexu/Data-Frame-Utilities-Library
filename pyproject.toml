@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dfutils"
+version = "0.1.0"
+description = "DataFrame utilities"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib"
+]
